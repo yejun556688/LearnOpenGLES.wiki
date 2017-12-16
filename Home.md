@@ -1,2 +1,2 @@
 ### > Welcome to the LearnOpenGLES wiki!
-> fffffff![/home/mi/下载/24g58PICmse_1024.jpg](sss)
+> fffffff![http://image.baidu.com/search/detail?ct=503316480&z=0&ipn=d&word=%E5%9B%BE%E7%89%87%E4%B8%8B%E8%BD%BD&hs=0&pn=0&spn=0&di=28588951160&pi=0&rn=1&tn=baiduimagedetail&is=0%2C0&ie=utf-8&oe=utf-8&cl=2&lm=-1&cs=582174635%2C695573403&os=1463313974%2C3769050352&simid=3215459710%2C3833159416&adpicid=0&lpn=0&ln=30&fr=ala&fm=&sme=&cg=&bdtype=0&oriquery=&objurl=http%3A%2F%2Fpic.58pic.com%2F58pic%2F17%2F76%2F26%2F24g58PICmse_1024.jpg&fromurl=ippr_z2C%24qAzdH3FAzdH3Fooo_z%26e3Bcbrtv_z%26e3Bv54AzdH3Ff7vwtAzdH3F800mdmd9_z%26e3Bip4s&gsm=0](sss)
